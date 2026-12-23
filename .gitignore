@@ -1,0 +1,23 @@
+# Android / Gradle
+*.iml
+.gradle/
+build/
+.idea/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# Secrets / Keys (never commit signing keys or tokens)
+*.keystore
+*.jks
+.env
+
+# Python
+__pycache__/
+*.pyc

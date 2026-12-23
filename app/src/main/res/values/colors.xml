@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#101318</color>
+    <color name="bg_panel">#171C24</color>
+    <color name="bg_header">#1E2530</color>
+    <color name="bg_selected">#283548</color>
+    <color name="accent_cyan">#33B5E5</color>
+    <color name="accent_orange">#FFAB40</color>
+    <color name="text_primary">#ECF0F5</color>
+    <color name="text_secondary">#95A1B2</color>
+    <color name="ic_launcher_background">#101318</color>
+</resources>
